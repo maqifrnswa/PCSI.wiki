@@ -1,6 +1,6 @@
 Notes on PCSI scripts working with different hardware. Please add rows and notes for your results:
 
-| Hardware Tested | Notes  |
+| TNC/Modem Tested | Notes  |
 | ----------- | ----------- |
 | Direwolf       | Tx & Rx works |
 | Kenwood TH-D72 | Tx & Rx works.      |
